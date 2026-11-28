@@ -1,0 +1,13 @@
+# Build caches and output
+.gradle/
+.kotlin/
+build/
+
+# Local SDK path
+local.properties
+
+# macOS metadata
+.DS_Store
+
+# Java heap dumps
+*.hprof
